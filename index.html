@@ -852,7 +852,7 @@ function demoBrand() {
     ids.forEach(function (id, k) {
       months.forEach(function (m) { if (m <= q.ld.slice(0, 7) && rnd() > 0.35 + k * 0.15) { (q.b[id] = q.b[id] || {})[m] = Math.round(rnd() * 30 + 3) * 500; } });
     });
-    if (n % 3 === 0) q.r.tokyo = { q: 4 + n, s: (4 + n) * 730, f: q.ld, l: q.ld, z: { '100 г': 4 + n } };
+    if (n % 3 === 0) q.r.pina = { q: 4 + n, s: (4 + n) * 730, f: q.ld, l: q.ld, z: { '100 г': 4 + n } };
     if (n % 4 === 1) q.r.currant = { q: 2 + n, s: (2 + n) * 1550, f: q.ld, l: q.ld, z: { '250 г': 2 + n } };
     return q;
   });
@@ -860,7 +860,7 @@ function demoBrand() {
     v: 1, syncedAt: today + ' ' + now.toTimeString().slice(0, 5), channel: 'Деус', from: y + '-01-01', debtFrom: addDays(today, -100),
     orders: 148, noAddr: 0, firstDay: y + '-01-05', lastDay: today, months: months,
     brands: [{ id: 'deus', title: 'DEUS', lastPad: false }, { id: 'huligan', title: 'Хулиган', lastPad: true }, { id: 'blansh', title: 'Blansh и Nuar', lastPad: true }],
-    aromas: [{ id: 'tokyo', title: 'DEUS TOKYO SPRING', color: '#d98fa8' }, { id: 'currant', title: 'DEUS BLACK CURRANT', color: '#6b4a9e' }],
+    aromas: [{ id: 'pina', title: 'DEUS PINA COLADA', color: '#d98fa8' }, { id: 'currant', title: 'DEUS BLACK CURRANT', color: '#6b4a9e' }],
     points: points,
     debts: D.points.filter(function (p) { return p.d > 0; }).map(function (p, n) {
       return { num: '0049' + n, cid: p.id, iso: addDays(today, -3 - n * 9), client: p.n + ' / ИП Демо', amount: p.d + 4000, paid: 4000, balance: p.d, addr: '443000, Россия, Самарская обл, г ' + p.a };
