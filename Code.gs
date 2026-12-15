@@ -700,7 +700,7 @@ var BRANDS_DEF = [
 ];
 /* Ароматы под мониторинг запуска: в названии товара должны быть все слова из must и одно из kw. */
 var AROMAS_DEF = [
-  { id: 'tokyo',   title: 'DEUS TOKYO SPRING',  must: ['deus'], kw: ['tokyo spring'],  color: '#d98fa8', dark: '#3a1a26' },
+  { id: 'pina',    title: 'DEUS PINA COLADA',   must: ['deus'], kw: ['pina colada', 'piña colada'], color: '#d98fa8', dark: '#3a1a26' },
   { id: 'currant', title: 'DEUS BLACK CURRANT', must: ['deus'], kw: ['black currant'], color: '#6b4a9e', dark: '#251a3a' }
 ];
 
